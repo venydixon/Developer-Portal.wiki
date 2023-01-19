@@ -12,11 +12,25 @@ Create a Developer Portal account to leverage Paycor’s suite of public APIs.
 Learn to create users and build applications in the selected environments for API calls.
 
 [API](https://github.com/venydixon/Developer-Portal/wiki/Home/_edit#_Explore_Paycor%E2%80%99s_Public)
-Please refer to the public APIs Paycor has available to build your apps.
+Please look at the public APIs Paycor has available to build your apps.
+
+# Environments Overview
+Paycor’s Developer Portal provides a Sandbox and Production environment to build applications. Each environment has separate sign-in credentials and will use different credentials. 
+
+## Sandbox 
+Use the Sandbox as a test environment to access the API resources. The same APIs will be available in Production and function the same way; just the data is different.
+In our Sandbox, the developer can access data using the same Paycor account used to build applications.
+
+Sandbox URL: 
+https://developers-sandbox.paycor.com/
+
+Sample Sandbox API URL:
+https://apis-sandbox.paycor.com/v1/employees/b706c508-b0a6-0000-0000-000050ea0300
+
 
 NOTE: The expected turnaround time for a Sandbox environment creation is 7-10 business days.
 
-# Production 
+## Production 
 Production is the live environment to publish applications. In our Production environment, a developer will not have access to activate applications. However, personnel with full access within Paycor System (HR, Payroll Admin, Company) will enable access.
 
 Clients with a Company Developer Portal Account can access Production with their Paycor credentials.
