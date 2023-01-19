@@ -5,9 +5,9 @@ You will need to activate your Application and get an Access Token (a JWT Bearer
 <body>
 <!--StartFragment-->
 
-**Security Scheme Type** | API Key
--- | --****
-**Authorization **       | Authorization
+Security Scheme Type | API Key
+-- | --
+Header parameter name:| Authorization
 
 <!--EndFragment-->
 </body>
