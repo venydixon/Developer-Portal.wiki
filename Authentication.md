@@ -3,4 +3,11 @@ You will need to activate your Application and get an Access Token (a JWT Bearer
 
 Security Scheme Type `API Key`
 
-Header parameter name `Authorization`
+Header Parameter Name `Authorization`
+
+## Apim-Subscription-Key
+Provide the APIm subscription key that you would like to use.
+
+Security Scheme Type `API Key`
+
+Header Parameter Name `Ocp-Apim-Subscription-Key`
