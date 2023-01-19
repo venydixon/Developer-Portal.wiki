@@ -1,5 +1,3 @@
-# Welcome to the Developer Portal
-
 Paycor’s Developer Portal enables developers to create and manage applications, set up users, and specify which APIs to call.
 You will find information about our Public API and associated processes to write your integration with Paycor.
 
