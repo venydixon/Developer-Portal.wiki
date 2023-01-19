@@ -13,3 +13,17 @@ Learn to create users and build applications in the selected environments for AP
 
 [API](https://github.com/venydixon/Developer-Portal/wiki/Home/_edit#_Explore_Paycor%E2%80%99s_Public)
 Please refer to the public APIs Paycor has available to build your apps.
+
+NOTE: The expected turnaround time for a Sandbox environment creation is 7-10 business days.
+
+# Production 
+Production is the live environment to publish applications. In our Production environment, a developer will not have access to activate applications. However, personnel with full access within Paycor System (HR, Payroll Admin, Company) will enable access.
+
+Clients with a Company Developer Portal Account can access Production with their Paycor credentials.
+
+Production URL: 
+https://developers.paycor.com/
+
+Sample Production API URL: 
+https://apis.paycor.com/v1/employees/b706c508-b0a6-0000-0000-000050ea0300
+
